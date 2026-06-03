@@ -1,0 +1,6 @@
+{
+  "name": "ICU Patient Tracker",
+  "description": "تطبيق لمتابعة المرضى في العناية المركزة يشمل التاريخ المرضي السابق والحالي، الملاحظات اليومية، التحاليل المخبرية، وسجل الأدوية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
